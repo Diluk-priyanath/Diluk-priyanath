@@ -17,7 +17,7 @@
 
 <br>
 
-- 📫 How to reach me **dilukpriyanath26@gmail.com**
+- 📫 How to reach me **Use my site**
 
 - ⚡ Fun fact **I treat every bug as a puzzle - and I love solving puzzles!**
 
