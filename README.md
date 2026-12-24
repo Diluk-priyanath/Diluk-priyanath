@@ -11,6 +11,7 @@
 
 - :school: I am an `Undergraduate ` at *University of Colombo*.
 - :computer: I love using Software as a solution for every `Problem`.
+- I built [FrameCrop](https://framecrop.tech/video-editor/) to edit videos in the browser. Try the [Sinhala video editor](https://framecrop.tech/sinhala-video-editor/) or see [how to fix broken Sinhala titles in MP4 exports](https://framecrop.tech/guides/sinhala-unicode-video-titles-guide/).
 - :student: I’m currently learning `Information Technology`.
 - :nerd_face: Always `learning new things`.
 - :thinking: I’m currently open for a new `job opportunity`,
